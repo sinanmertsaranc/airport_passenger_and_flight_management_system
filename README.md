@@ -4,15 +4,17 @@ A Java console application built from scratch for the **CENG 201 (Data Structure
 
 ## Project Structure
 
-- `Passenger.java` - Stores passenger details (`passengerId`, `name`, `flightNumber`, `ticketClass`, `boardingGroup`).
-- `PassengerList.java` - Custom Singly Linked List for managing registered passengers (`addPassenger`, `removePassenger`, `findPassenger`, `printList`).
-- `BoardingRequest.java` - Stores boarding queue request data (`passengerId`, `flightNumber`, `requestTime`).
-- `BoardingQueue.java` - Custom FIFO Queue implemented with a Linked List (`enqueue`, `dequeue`, `size`, `printQueue`).
-- `BoardingRecord.java` - Stores completed boarding log entries (`passengerId`, `flightNumber`, `requestTime`).
-- `BoardingStack.java` - Custom LIFO Stack implemented with a Linked List (`push`, `pop`, `peek`, `printStack`).
-- `AirportSystem.java` - Integrates the Linked List, Queue, and Stack, processes boarding requests, and sorts passengers by ticket class priority (`First`, `Business`, `Economy`) using Bubble Sort.
-- `Main.java` - Runs the test scenarios for Tasks 1 through 4.
-- `Airport_Management_System_Report.pdf` - Contains Big O time complexity analyses, console outputs, and GitHub contribution logs.
+All source files and the project report are located inside the `src/` directory:
+
+- `src/Passenger.java` - Stores passenger details (`passengerId`, `name`, `flightNumber`, `ticketClass`, `boardingGroup`).
+- `src/PassengerList.java` - Custom Singly Linked List for managing registered passengers (`addPassenger`, `removePassenger`, `findPassenger`, `printList`).
+- `src/BoardingRequest.java` - Stores boarding queue request data (`passengerId`, `flightNumber`, `requestTime`).
+- `src/BoardingQueue.java` - Custom FIFO Queue implemented with a Linked List (`enqueue`, `dequeue`, `size`, `printQueue`).
+- `src/BoardingRecord.java` - Stores completed boarding log entries (`passengerId`, `flightNumber`, `requestTime`).
+- `src/BoardingStack.java` - Custom LIFO Stack implemented with a Linked List (`push`, `pop`, `peek`, `printStack`).
+- `src/AirportSystem.java` - Integrates the Linked List, Queue, and Stack, processes boarding requests, and sorts passengers by ticket class priority (`First`, `Business`, `Economy`) using Bubble Sort.
+- `src/Main.java` - Runs the test scenarios for Tasks 1 through 4.
+- `src/Airport_Management_System_Report.pdf` - Contains Big O time complexity analyses, console outputs, and GitHub contribution logs.
 
 ## Implemented Tasks
 
@@ -23,13 +25,9 @@ A Java console application built from scratch for the **CENG 201 (Data Structure
 
 ## How to Compile and Run
 
-Open a terminal inside the project directory and run:
+Open a terminal inside the repository root and run:
 
 ```bash
+cd src
 javac *.java
 java Main
-```
-
-## Author
-
-- **Sinan Mert Saranç** (250446002) - Software Engineering, University of Turkish Aeronautical Association (UTAA)
