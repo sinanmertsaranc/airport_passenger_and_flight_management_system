@@ -31,3 +31,7 @@ Open a terminal inside the repository root and run:
 cd src
 javac *.java
 java Main
+
+## Author
+
+- **Sinan Mert Saranç** - Software Engineering, University of Turkish Aeronautical Association (UTAA)
